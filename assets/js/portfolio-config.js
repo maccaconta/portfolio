@@ -74,6 +74,17 @@ window.PORTFOLIO_CONFIG = {
       "section": "financial-services"
     },
     {
+      "slug": "bladex-data-lakehouse",
+      "company": "BLADEX",
+      "logo": "",
+      "sector": "Financial Services",
+      "title": "Data Lakehouse & Governança de Dados",
+      "subtitle": "Estratégia, arquitetura e implementação de uma plataforma de dados baseada em Microsoft OneLake, com governança desde a origem e evolução para analytics e IA.",
+      "hero": "bladex-data-lakehouse-cover.webp",
+      "position": "center 50%",
+      "section": "financial-services"
+    },
+    {
       "slug": "prodesp-servicos-digitais",
       "company": "PRODESP",
       "logo": "logo-prodesp.svg",
