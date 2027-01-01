@@ -14,8 +14,19 @@ window.PORTFOLIO_CONFIG = {
       "sector": "Utilities & Energy",
       "title": "Hydro 4.0",
       "subtitle": "Monitoramento integrado de barragens e ativos críticos, combinando telemetria, dados ambientais, analytics e operação.",
-      "hero": "energy-wind-solar.webp",
-      "position": "center center",
+      "hero": "cpfl-hydro-cover.webp",
+      "position": "center 46%",
+      "section": "utilities"
+    },
+    {
+      "slug": "equatorial-sinapse",
+      "company": "Equatorial Energia",
+      "logo": "",
+      "sector": "Utilities & Energy",
+      "title": "Sinapse - Gestão Inteligente de Ativos",
+      "subtitle": "Projeto de IoT para gestão de equipamento e sensores de subestações de energia, integrando dados telemétricos, Inteligência Artificial, digital twins e simulação de cenários de risco operacional.",
+      "hero": "equatorial-sinapse-cover.webp",
+      "position": "center 56%",
       "section": "utilities"
     },
     {
@@ -26,7 +37,7 @@ window.PORTFOLIO_CONFIG = {
       "title": "IA Conversacional para Inteligência Comercial",
       "subtitle": "Analytics conversacional com Databricks AI/BI Genie para transformar perguntas de negócio em respostas governadas.",
       "hero": "health-lab.webp",
-      "position": "center center",
+      "position": "center 52%",
       "section": "ai"
     },
     {
@@ -37,7 +48,7 @@ window.PORTFOLIO_CONFIG = {
       "title": "Meu Coach",
       "subtitle": "Treinamento comercial com IA conversacional, RAG, voz, personas médicas e feedback mensurável.",
       "hero": "health-doctor.webp",
-      "position": "center center",
+      "position": "center 44%",
       "section": "ai"
     },
     {
@@ -48,7 +59,7 @@ window.PORTFOLIO_CONFIG = {
       "title": "Conciliação Bancária Inteligente",
       "subtitle": "Regras de negócio para conciliação CC × SAC, com GenAI aplicada somente às exceções que exigem investigação contextual.",
       "hero": "finance-markets.webp",
-      "position": "center center",
+      "position": "center 52%",
       "section": "financial-services"
     },
     {
@@ -58,8 +69,8 @@ window.PORTFOLIO_CONFIG = {
       "sector": "Financial Services",
       "title": "Plataforma Corporativa de Governança de IA",
       "subtitle": "Centralização, segurança, model governance, rastreabilidade e AI FinOps para adoção corporativa de GenAI.",
-      "hero": "finance-stylus.webp",
-      "position": "center center",
+      "hero": "bwgi-ai-governance-cover.webp",
+      "position": "center 50%",
       "section": "financial-services"
     },
     {
@@ -70,7 +81,7 @@ window.PORTFOLIO_CONFIG = {
       "title": "Plataforma Digital de Serviços",
       "subtitle": "Orquestração de jornadas digitais para Detran-SP e Poupatempo, conectando IA, autenticação, APIs e sistemas legados críticos.",
       "hero": "government-architecture.webp",
-      "position": "center center",
+      "position": "center 42%",
       "section": "government"
     },
     {
@@ -81,7 +92,7 @@ window.PORTFOLIO_CONFIG = {
       "title": "Indústria 5.0",
       "subtitle": "Industrial Data Fabric sobre AWS, integrando OT/IT, contexto operacional, Digital Twins, analytics e IA.",
       "hero": "automotive-motion.webp",
-      "position": "center center",
+      "position": "center 54%",
       "section": "industry"
     }
   ]

@@ -7,7 +7,7 @@ const heroHost = document.querySelector('[data-hero-gallery]');
 if(heroHost && window.PORTFOLIO_CONFIG){
   const projects = window.PORTFOLIO_CONFIG.projects;
   const slidesHost = heroHost.querySelector('[data-hero-slides]');
-  slidesHost.innerHTML = projects.map((p,i)=>`<article class="hero-slide ${i===0?'active':''}" data-hero-slide>
+  slidesHost.innerHTML = projects.map((p,i)=>`<article class="hero-slide ${i===0?'active':''}" data-hero-slide data-project="${p.slug}">
     <img class="hero-image" src="assets/images/heroes/${p.hero}" alt="${p.company} — ${p.title}" style="object-position:${p.position||'center'}">
     <div class="hero-shade"></div>
     <div class="hero-copy">

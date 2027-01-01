@@ -323,3 +323,25 @@
 @media(max-width:1050px){.work-card{grid-template-columns:42px minmax(220px,36%) minmax(0,1fr)}.work-card-open{grid-column:3;justify-self:start;margin-top:-2px}.work-heading{grid-template-columns:1fr}.section-home-link{justify-self:start}}
 @media(max-width:760px){.work-card{grid-template-columns:34px 1fr;gap:18px 16px}.work-card-index{grid-row:1}.work-thumb{grid-column:2;grid-row:1}.work-card-body{grid-column:2;padding-right:0}.work-card-open{grid-column:2}.work-card h3{font-size:clamp(28px,8vw,42px)}.work-card p{font-size:13px}.work-heading h2{font-size:clamp(38px,11vw,58px)}}
 @media(max-width:480px){.work-card{grid-template-columns:1fr}.work-card-index{grid-column:1;grid-row:auto}.work-thumb,.work-card-body,.work-card-open{grid-column:1}.work-card-meta em:before{display:none}.work-card-meta{gap:7px;flex-direction:column;align-items:flex-start}}
+
+
+
+/* v21 — project-specific hero framing. Preserves the cinematic zoom while protecting focal subjects. */
+.hero-image{transform:scale(1.012);transition:transform 9s linear}
+.hero-slide.active .hero-image{transform:scale(1.052)}
+.hero-slide[data-project="hydro-4-0"] .hero-image{transform-origin:34% 50%}
+.hero-slide[data-project="hydro-4-0"].active .hero-image{transform:scale(1.040)}
+.hero-slide[data-project="equatorial-sinapse"] .hero-image{transform-origin:50% 58%}
+.hero-slide[data-project="equatorial-sinapse"].active .hero-image{transform:scale(1.042)}
+.hero-slide[data-project="ache-genie"] .hero-image{transform-origin:68% 52%}
+.hero-slide[data-project="ache-genie"].active .hero-image{transform:scale(1.050)}
+.hero-slide[data-project="ems-meu-coach"] .hero-image{transform-origin:34% 46%}
+.hero-slide[data-project="ems-meu-coach"].active .hero-image{transform:scale(1.042)}
+.hero-slide[data-project="itau-conciliacao"] .hero-image{transform-origin:52% 52%}
+.hero-slide[data-project="itau-conciliacao"].active .hero-image{transform:scale(1.050)}
+.hero-slide[data-project="bwgi-governanca-ai"] .hero-image{transform-origin:50% 50%}
+.hero-slide[data-project="bwgi-governanca-ai"].active .hero-image{transform:scale(1.048)}
+.hero-slide[data-project="prodesp-servicos-digitais"] .hero-image{transform-origin:52% 42%}
+.hero-slide[data-project="prodesp-servicos-digitais"].active .hero-image{transform:scale(1.042)}
+.hero-slide[data-project="toyota-industria-5"] .hero-image{transform-origin:62% 54%}
+.hero-slide[data-project="toyota-industria-5"].active .hero-image{transform:scale(1.050)}
