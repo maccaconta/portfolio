@@ -21,14 +21,16 @@ if(heroHost && window.PORTFOLIO_CONFIG){
   const slides=[...heroHost.querySelectorAll('[data-hero-slide]')];
   const counter=heroHost.querySelector('[data-hero-count]');
   const bar=heroHost.querySelector('[data-hero-progress] span');
-  let current=0,timer=null;
+  const requestedHero=new URLSearchParams(window.location.search).get('hero');
+  const requestedIndex=requestedHero?projects.findIndex(p=>p.slug===requestedHero):-1;
+  let current=requestedIndex>=0?requestedIndex:0,timer=null;
   const duration=7000;
   const show=(n)=>{current=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===current));if(counter)counter.textContent=`${String(current+1).padStart(2,'0')} / ${String(slides.length).padStart(2,'0')}`;if(bar){bar.style.animation='none';void bar.offsetWidth;bar.style.animation=`heroProgress ${duration}ms linear`}};
   const start=()=>{clearInterval(timer);timer=setInterval(()=>show(current+1),duration)};
   heroHost.querySelector('[data-hero-prev]')?.addEventListener('click',()=>{show(current-1);start()});
   heroHost.querySelector('[data-hero-next]')?.addEventListener('click',()=>{show(current+1);start()});
   let sx=0;heroHost.addEventListener('touchstart',e=>sx=e.changedTouches[0].screenX,{passive:true});heroHost.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-sx;if(Math.abs(dx)>50){show(current+(dx<0?1:-1));start()}},{passive:true});
-  show(0);start();
+  show(current);start();
 }
 
 // Technical project slideshow
