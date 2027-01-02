@@ -52,9 +52,9 @@ window.PORTFOLIO_CONFIG = {
       "section": "ai"
     },
     {
-      "slug": "itau-conciliacao",
-      "company": "Itaú",
-      "logo": "logo-itau.svg",
+      "slug": "prosegur-cash-conciliacao",
+      "company": "PROSEGUR Cash",
+      "logo": "logo-prosegur-cash.svg",
       "sector": "Financial Services",
       "title": "Conciliação Bancária Inteligente",
       "subtitle": "Regras de negócio para conciliação CC × SAC, com GenAI aplicada somente às exceções que exigem investigação contextual.",

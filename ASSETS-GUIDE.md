@@ -11,7 +11,7 @@ A home e as capas dos projetos foram preparadas para troca rápida de assets.
 - CPFL / Hydro 4.0: `energy-wind-solar.webp` + `logo-cpfl.svg`
 - Aché: `health-lab.webp` + `logo-ache.svg`
 - EMS: `health-doctor.webp` + `logo-ems.svg`
-- Itaú: `finance-markets.webp` + `logo-itau.svg`
+- PROSEGUR Cash: `finance-markets.webp` + `logo-prosegur-cash.svg`
 - BWGI: `finance-stylus.webp` + `logo-bwgi.svg`
 - PRODESP: `government-architecture.webp` + `logo-prodesp.svg`
 - Toyota: `automotive-motion.webp` + `logo-toyota.svg`

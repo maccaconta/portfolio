@@ -337,8 +337,8 @@
 .hero-slide[data-project="ache-genie"].active .hero-image{transform:scale(1.050)}
 .hero-slide[data-project="ems-meu-coach"] .hero-image{transform-origin:34% 46%}
 .hero-slide[data-project="ems-meu-coach"].active .hero-image{transform:scale(1.042)}
-.hero-slide[data-project="itau-conciliacao"] .hero-image{transform-origin:52% 52%}
-.hero-slide[data-project="itau-conciliacao"].active .hero-image{transform:scale(1.050)}
+.hero-slide[data-project="prosegur-cash-conciliacao"] .hero-image{transform-origin:52% 52%}
+.hero-slide[data-project="prosegur-cash-conciliacao"].active .hero-image{transform:scale(1.050)}
 .hero-slide[data-project="bwgi-governanca-ai"] .hero-image{transform-origin:50% 50%}
 .hero-slide[data-project="bwgi-governanca-ai"].active .hero-image{transform:scale(1.048)}
 .hero-slide[data-project="bladex-data-lakehouse"] .hero-image{transform-origin:50% 50%}
